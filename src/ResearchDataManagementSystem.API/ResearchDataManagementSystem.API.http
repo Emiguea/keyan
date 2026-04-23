@@ -1,0 +1,6 @@
+@ResearchDataManagementSystem.API_HostAddress = http://localhost:5232
+
+GET {{ResearchDataManagementSystem.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
