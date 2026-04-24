@@ -1,0 +1,13 @@
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\obj\Debug\net9.0\ResearchDataManagementSystem.Core.csproj.AssemblyReference.cache
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\obj\Debug\net9.0\ResearchDataManagementSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\obj\Debug\net9.0\ResearchDataManagementSystem.Core.AssemblyInfoInputs.cache
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\obj\Debug\net9.0\ResearchDataManagementSystem.Core.AssemblyInfo.cs
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\obj\Debug\net9.0\ResearchDataManagementSystem.Core.csproj.CoreCompileInputs.cache
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\obj\Debug\net9.0\ResearchDataManagementSystem.Core.sourcelink.json
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\bin\Debug\net9.0\ResearchDataManagementSystem.Core.deps.json
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\bin\Debug\net9.0\ResearchDataManagementSystem.Core.dll
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\bin\Debug\net9.0\ResearchDataManagementSystem.Core.pdb
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\obj\Debug\net9.0\ResearchDataManagementSystem.Core.dll
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\obj\Debug\net9.0\refint\ResearchDataManagementSystem.Core.dll
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\obj\Debug\net9.0\ResearchDataManagementSystem.Core.pdb
+E:\projects\keyan\src\ResearchDataManagementSystem.Core\obj\Debug\net9.0\ref\ResearchDataManagementSystem.Core.dll
