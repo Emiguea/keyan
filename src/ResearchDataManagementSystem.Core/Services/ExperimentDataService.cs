@@ -96,7 +96,7 @@ namespace ResearchDataManagementSystem.Core.Services
             }
         }
 
-        public async Task<DataStatistics> GetStatisticsAsync(IEnumerable<ExperimentData> data)
+        public DataStatistics GetStatistics(IEnumerable<ExperimentData> data)
         {
             var numericData = data.Where(d => d.NumericValue.HasValue).Select(d => d.NumericValue!.Value).ToList();
 

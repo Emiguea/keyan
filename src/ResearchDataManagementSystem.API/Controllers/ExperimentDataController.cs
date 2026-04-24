@@ -104,7 +104,7 @@ namespace ResearchDataManagementSystem.API.Controllers
                 minValue,
                 maxValue);
 
-            var statistics = await _experimentDataService.GetStatisticsAsync(data);
+            var statistics = _experimentDataService.GetStatistics(data);
             return Ok(statistics);
         }
 

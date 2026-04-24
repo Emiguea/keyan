@@ -42,7 +42,7 @@ namespace ResearchDataManagementSystem.API.Controllers
                 minValue,
                 maxValue);
 
-            var statistics = await _experimentDataService.GetStatisticsAsync(data);
+            var statistics = _experimentDataService.GetStatistics(data);
             return Ok(statistics);
         }
 
@@ -97,7 +97,7 @@ namespace ResearchDataManagementSystem.API.Controllers
                 }
             };
 
-            var reportContent = await _reportGenerationService.GenerateExperimentReportAsync(
+            var reportContent = _reportGenerationService.GenerateExperimentReport(
                 experiment,
                 data,
                 request.ReportTitle ?? "科研数据分析报告",
@@ -134,7 +134,7 @@ namespace ResearchDataManagementSystem.API.Controllers
                 }
             };
 
-            var reportContent = await _reportGenerationService.GenerateExperimentReportAsync(
+            var reportContent = _reportGenerationService.GenerateExperimentReport(
                 experiment,
                 data,
                 request.ReportTitle ?? "科研数据分析报告",

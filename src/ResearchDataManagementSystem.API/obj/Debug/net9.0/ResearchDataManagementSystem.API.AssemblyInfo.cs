@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ResearchDataManagementSystem.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+575f114f2cc89623d1afcd0ae20c274dda3f2046")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+67e792e15bfc17a5dc95105307a45d2e0e12f8f4")]
 [assembly: System.Reflection.AssemblyProductAttribute("ResearchDataManagementSystem.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ResearchDataManagementSystem.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -12,13 +12,13 @@ namespace ResearchDataManagementSystem.Core.Services
             _experimentDataService = experimentDataService;
         }
 
-        public async Task<ReportContent> GenerateExperimentReportAsync(
+        public ReportContent GenerateExperimentReport(
             Experiment experiment,
             IEnumerable<ExperimentData> data,
             string reportTitle,
             string reportType)
         {
-            var statistics = await _experimentDataService.GetStatisticsAsync(data);
+            var statistics = _experimentDataService.GetStatistics(data);
 
             var reportContent = new ReportContent
             {
@@ -196,7 +196,8 @@ namespace ResearchDataManagementSystem.Core.Services
 
         private string EscapeCsvField(string field)
         {
-            if (field.Contains(',') || field.Contains('"') || field.Contains('\n') || field.Contains('\r'))
+            if (field.Contains(',') || field.Contains('"') || field.Contains('\n') || field.Contains('\r') ||
+                field.StartsWith(' ') || field.EndsWith(' '))
             {
                 return $"\"{field.Replace("\"", "\"\"")}\"";
             }

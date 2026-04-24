@@ -251,7 +251,8 @@ namespace ResearchDataManagementSystem.Core.Services
 
         private string EscapeCsvField(string field)
         {
-            if (field.Contains(',') || field.Contains('"') || field.Contains('\n') || field.Contains('\r'))
+            if (field.Contains(',') || field.Contains('"') || field.Contains('\n') || field.Contains('\r') ||
+                field.StartsWith(' ') || field.EndsWith(' '))
             {
                 return $"\"{field.Replace("\"", "\"\"")}\"";
             }
